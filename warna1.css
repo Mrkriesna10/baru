@@ -1,0 +1,13 @@
+/* penggunaan kode warna */
+
+.header1 {
+  background-color: tomato; /* warna solid */
+}
+
+.header2 {
+  background-color: #d142f5; /* kode warna */
+}
+
+.header3 {
+  background-color: rgb(20, 150, 242); /* kode wana rgb */
+}

@@ -1,0 +1,31 @@
+h1 {
+  background-color: rgb(148, 125, 80);
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+} /* HEADER 1 */
+
+h2 {
+  background-color: rgb(60, 60, 161);
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+
+h3 {
+  background-color: rgb(172, 55, 113);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h4 {
+  background-color: rgb(255, 0, 212);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h5 {
+  background-color: rgb(220, 235, 145);
+  font-family: "Times New Roman", Times, serif;
+}
+
+h6 {
+  background-color: rgb(255, 255, 50);
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}

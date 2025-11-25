@@ -1,0 +1,13 @@
+.header1 {
+  background-color: brown;
+  color: aliceblue;
+  text-decoration: dashed;
+  text-align: justify;
+  font-weight: 200;
+  font-style: inherit;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.body {
+  background-color: rgb(255, 1, 158);
+}

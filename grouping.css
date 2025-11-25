@@ -1,0 +1,9 @@
+p,
+h1,
+h2,
+h3 {
+  text-overflow: ellipsis;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  text-align: justify;
+  background-color: aqua;
+}

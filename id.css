@@ -1,0 +1,15 @@
+#para1 {
+  background-color: black;
+  font-style: oblique;
+  color: aqua;
+  font-size: medium;
+  text-decoration-line: overline;
+  text-decoration-color: aquamarine;
+}
+
+#header1 {
+  background-color: aqua;
+  color: black;
+  font-style: italic;
+  font-size: larger;
+}
